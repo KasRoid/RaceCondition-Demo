@@ -1,0 +1,21 @@
+{
+  "name": "race-condition-demo",
+  "version": "1.0.0",
+  "description": "Cache-DB race condition demonstration in multi-threaded environment",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test:basic": "ts-node src/test-basic.ts",
+    "test:fixed": "ts-node src/test-fixed.ts",
+    "test:comparison": "ts-node src/test-comparison.ts",
+    "test:all": "npm run test:comparison"
+  },
+  "keywords": ["race-condition", "cache", "database", "multi-threading"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
